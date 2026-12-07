@@ -1,0 +1,19 @@
+{
+  "name": "ABC Adventures Daycare, LLC",
+  "address": "205 East Wilson Street, Valliant, OK 74764",
+  "city": "Valliant, Oklahoma",
+  "phone": "580-933-7070",
+  "tel": "+15809337070",
+  "email": "abcadventures2024@gmail.com",
+  "director": "Lindsey McDonald",
+  "license": "K830057653",
+  "hours": "5:30 AM \u2013 6:30 PM",
+  "quality": "4-star",
+  "subsidy": true,
+  "dropIn": false,
+  "yearRound": true,
+  "source": "https://childcarefind.okdhs.org/providers/K830057653",
+  "maps": "https://www.google.com/maps/search/?api=1&query=205+East+Wilson+Street+Valliant+OK+74764",
+  "domain": "",
+  "capacity": 40
+}
